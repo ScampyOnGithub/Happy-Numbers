@@ -1,6 +1,6 @@
-def isHappyNumber(x):
+def isHappyNumber(x: int) -> bool:
 
-    # Function that checks whether a given integer, x, is considered to be Happy or Sad
+    # Function that checks whether a given integer, x, is considered to be Happy or not
     # https://en.wikipedia.org/wiki/Happy_number
 
     try:
@@ -22,6 +22,9 @@ def isHappyNumber(x):
     except ValueError:
         print("Error: Expected value of type 'int'.")
 
-    
-print(isHappyNumber("Beans"))
-print(isHappyNumber(592))
+def main() -> None:
+    print(isHappyNumber("foo"))
+    print(isHappyNumber(592))
+
+if __name__ == "__main__":
+    main()
